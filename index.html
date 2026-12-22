@@ -17,6 +17,12 @@
       html { color-scheme: dark; }
       body { background: #081621; color: #f3f8fb; font: 16px system-ui, sans-serif; }
       #root { display: flex; flex-direction: column; min-height: 0; height: var(--tripsee-viewport-height, 100dvh); }
+      input, textarea { caret-color: #69e4cb; }
+      input:focus, textarea:focus, [data-field-group]:focus-within {
+        outline: 2px solid #69e4cb;
+        outline-offset: -2px;
+      }
+      [data-field-group] input:focus { outline: none; }
       .tripsee-gender {
         appearance: none;
         border-color: var(--tripsee-select-border);
@@ -39,6 +45,6 @@
   <body>
     <noscript>Enable JavaScript to open TripSee.</noscript>
     <div id="root"></div>
-  <script src="/_expo/static/js/web/index-ab3fab175d0fbf3d6645c99ae67b62f3.js" defer></script>
+  <script src="/_expo/static/js/web/index-8c0d0dfdf5162093b5cae256ddf80e4e.js" defer></script>
 </body>
 </html>
