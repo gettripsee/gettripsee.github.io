@@ -17,6 +17,16 @@
       html { color-scheme: dark; }
       body { background: #081621; color: #f3f8fb; font: 16px system-ui, sans-serif; }
       #root { display: flex; flex-direction: column; min-height: 0; height: var(--tripsee-viewport-height, 100dvh); }
+      .tripsee-gender {
+        appearance: none;
+        border-color: var(--tripsee-select-border);
+        background-image: linear-gradient(45deg, transparent 50%, var(--tripsee-select-arrow) 50%),
+          linear-gradient(135deg, var(--tripsee-select-arrow) 50%, transparent 50%);
+        background-position: right 18px center, right 13px center;
+        background-size: 5px 5px;
+        background-repeat: no-repeat;
+      }
+      .tripsee-gender:focus { outline: none; border-color: var(--tripsee-select-focus); }
       /* Match Google's iframe document scheme so Safari doesn't paint a white backdrop. */
       .tripsee-google-button iframe { color-scheme: light; }
       dialog { background: #102630; color: inherit; border: 1px solid #52636a; border-radius: 16px; width: min(420px, calc(100vw - 60px)); padding: 20px; }
@@ -29,6 +39,6 @@
   <body>
     <noscript>Enable JavaScript to open TripSee.</noscript>
     <div id="root"></div>
-  <script src="/_expo/static/js/web/index-a56686aaaa0e08e385c513a7ef7bfead.js" defer></script>
+  <script src="/_expo/static/js/web/index-830dd59ff68aa83e2e9db5850a324a01.js" defer></script>
 </body>
 </html>
