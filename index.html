@@ -16,6 +16,8 @@
       html { color-scheme: dark; }
       body { background: #081621; color: #f3f8fb; font: 16px system-ui, sans-serif; }
       #root { display: flex; flex-direction: column; }
+      /* Match Google's iframe document scheme so Safari doesn't paint a white backdrop. */
+      .tripsee-google-button iframe { color-scheme: light; }
       dialog { background: #102630; color: inherit; border: 1px solid #52636a; border-radius: 16px; width: min(420px, calc(100vw - 60px)); padding: 20px; }
       dialog::backdrop { background: #081621bb; }
       dialog h2 { margin: 0; }
@@ -26,6 +28,6 @@
   <body>
     <noscript>Enable JavaScript to open TripSee.</noscript>
     <div id="root"></div>
-  <script src="/_expo/static/js/web/index-56635a7a1c34315414987d6a330aa021.js" defer></script>
+  <script src="/_expo/static/js/web/index-2833436f336159062518b83180b4cb16.js" defer></script>
 </body>
 </html>
